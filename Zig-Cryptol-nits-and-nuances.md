@@ -15,7 +15,7 @@ Cryptol>
 * `0x1 == 1` and `0b1 == 1` but `0x1 != 0b1`
 
 * The `=>` ("produces" is what I'll call it) operator in type signatures is inconsistent:
-    * func : {var} (/*constraints*/) => in -> in -> in -> out  // fully specified complex type signature
+    * func : {var} (/\*constraints\*/) => in -> in -> in -> out  // fully specified complex type signature
     * func : {var} in -> in -> in -> out // var name and interface specified, no constraints, no "produces" : accepted (seems sloppy)
     * func : {var} => in -> in -> in -> out // var name and interface specified, no constraints, "produces" : error (really?!?)
 
