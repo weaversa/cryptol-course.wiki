@@ -13,6 +13,7 @@ Cryptol>
 ```
 
 * `0x1 == 1` and `0b1 == 1` but `0x1 != 0b1`
+    * (`:t 0x1` is `[4]`; `:t 0b1` is `[1]`; `zext 0b1 == 0x1`)
 
 * Parsing of the `=>` ("produces" is what I'll call it) operator in type signatures:
     * func : {var} (/\*constraints\*/) => in -> in -> in -> out  // fully specified complex type signature
